@@ -8,4 +8,5 @@
 |4 |[https://analyticsindiamag.com/semantic-vs-instance-vs-panoptic-which-image-segmentation-technique-to-choose/ ](https://analyticsindiamag.com/semantic-vs-instance-vs-panoptic-which-image-segmentation-technique-to-choose/ )| 
 |5 |[https://towardsdatascience.com/image-segmentation-part-1-9f3db1ac1c50#161f ](https://towardsdatascience.com/image-segmentation-part-1-9f3db1ac1c50#161f ) |
 |6 |[https://youtu.be/qej73NGDQfohttps://www.analyticsvidhya.com/blog/2019/07/computer-vision-implementing-mask-r-cnn-image-segmentation/ ](https://youtu.be/qej73NGDQfohttps://www.analyticsvidhya.com/blog/2019/07/computer-vision-implementing-mask-r-cnn-image-segmentation/ ) |
+|7|[https://paperswithcode.com/method/fpn#:~:text=A%20Feature%20Pyramid%20Network%2C%20or,in%20a%20fully%20convolutional%20fashion.](https://paperswithcode.com/method/fpn#:~:text=A%20Feature%20Pyramid%20Network%2C%20or,in%20a%20fully%20convolutional%20fashion.)|
 
