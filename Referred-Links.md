@@ -9,4 +9,4 @@
 |5 |[https://towardsdatascience.com/image-segmentation-part-1-9f3db1ac1c50#161f ](https://towardsdatascience.com/image-segmentation-part-1-9f3db1ac1c50#161f ) |
 |6 |[https://youtu.be/qej73NGDQfohttps://www.analyticsvidhya.com/blog/2019/07/computer-vision-implementing-mask-r-cnn-image-segmentation/ ](https://youtu.be/qej73NGDQfohttps://www.analyticsvidhya.com/blog/2019/07/computer-vision-implementing-mask-r-cnn-image-segmentation/ ) |
 |7|[https://paperswithcode.com/method/fpn#:~:text=A%20Feature%20Pyramid%20Network%2C%20or,in%20a%20fully%20convolutional%20fashion.](https://paperswithcode.com/method/fpn#:~:text=A%20Feature%20Pyramid%20Network%2C%20or,in%20a%20fully%20convolutional%20fashion.)|
-
+|8|[https://viso.ai/deep-learning/mask-r-cnn/#:~:text=R%2DCNN%20or%20RCNN%2C%20stands,tasks%2C%20specifically%20for%20object%20detection.](https://viso.ai/deep-learning/mask-r-cnn/#:~:text=R%2DCNN%20or%20RCNN%2C%20stands,tasks%2C%20specifically%20for%20object%20detection.)|
